@@ -1,0 +1,34 @@
+# Model weights (too large for GitHub — download separately)
+best.pt
+*.pt
+*.weights
+
+# Violation screenshots saved at runtime
+violations/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Dataset files (too large for GitHub)
+*.zip
+dataset_extracted/
+datasets/
+
+# YOLOv8 training output
+runs/
+
+# macOS system files
+.DS_Store
+
+# IDE files
+.idea/
+.vscode/
+*.swp
